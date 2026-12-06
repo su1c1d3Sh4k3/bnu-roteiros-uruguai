@@ -28,3 +28,7 @@ Thumbs.db
 *.swp
 
 __pycache__/
+
+# Memória com credenciais: fica só na máquina (não sincroniza)
+.memoria-agentes/*credentials*
+.memoria-agentes/*credenciais*
